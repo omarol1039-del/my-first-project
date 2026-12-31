@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart &amp; Checkout | Hridoy Electron &amp; Electronic</title>
+  <meta name="description" content="Review your cart, adjust quantities, enter your delivery details and place a cash-on-delivery or WhatsApp order at Hridoy Electron & Electronic.">
+  <link rel="icon" type="image/svg+xml" href="images/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="cart">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a> › <span aria-current="page">Cart &amp; Checkout</span></nav>
+        <h1>Shopping Cart &amp; Checkout</h1>
+        <p>Review your items, add delivery details and place your order — no online payment required.</p>
+      </div>
+    </section>
+
+    <div class="container cart-page">
+      <div id="order-confirmation" class="order-confirmation" hidden></div>
+
+      <div class="cart-layout">
+        <div>
+          <!-- Cart Items -->
+          <section class="cart-card" aria-labelledby="cart-items-title">
+            <h2 id="cart-items-title">Your Cart (<span id="cart-item-count">0</span> items)</h2>
+            <div id="cart-items"></div>
+            <div class="empty-state" id="cart-empty" hidden>
+              <div class="empty-icon" aria-hidden="true">🛒</div>
+              <h3>Your cart is empty</h3>
+              <p>Looks like you haven't added anything yet. Explore our products to get started.</p>
+              <a class="btn btn--primary" href="products.html">Start Shopping</a>
+            </div>
+          </section>
+
+          <!-- Customer Checkout Form -->
+          <section class="cart-card checkout-block" id="checkout-section" aria-labelledby="checkout-title" hidden>
+            <h3 id="checkout-title" style="font-size:1.15rem">Delivery Information</h3>
+            <form id="checkout-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="customer-name">Full Name *</label>
+                  <input class="form-control" id="customer-name" name="name" type="text" placeholder="Your full name" autocomplete="name" required>
+                </div>
+                <div class="form-group">
+                  <label for="customer-phone">Phone Number *</label>
+                  <input class="form-control" id="customer-phone" name="phone" type="tel" placeholder="e.g. 01700-000000" autocomplete="tel" required>
+                </div>
+                <div class="form-group form-group--full">
+                  <label for="customer-address">Delivery Address *</label>
+                  <textarea class="form-control" id="customer-address" name="address" placeholder="House, road, area, landmark..." autocomplete="street-address" required></textarea>
+                </div>
+                <div class="form-group form-group--full">
+                  <label for="customer-city">City / Area</label>
+                  <input class="form-control" id="customer-city" name="city" type="text" placeholder="e.g. Dhaka, Mirpur" autocomplete="address-level2">
+                </div>
+                <div class="form-group form-group--full" style="margin-bottom:0">
+                  <label for="customer-notes">Order Notes (Optional)</label>
+                  <input class="form-control" id="customer-notes" name="notes" type="text" placeholder="Preferred delivery time or special instructions">
+                </div>
+              </div>
+            </form>
+          </section>
+        </div>
+
+        <!-- Order Summary -->
+        <aside class="summary-card" aria-labelledby="summary-title">
+          <h2 id="summary-title">Order Summary</h2>
+          <div id="summary-rows"></div>
+          <div class="free-delivery-note" id="free-delivery-note"></div>
+
+          <button class="btn btn--primary btn--block btn--lg" type="button" id="place-order">Place Order (Cash on Delivery)</button>
+          <a class="btn btn--whatsapp btn--block btn--lg" id="whatsapp-order" href="#" style="margin-top:10px">Send Order on WhatsApp</a>
+          <p class="whatsapp-note">🔒 No online payment is collected on this website. Pay cash when your order arrives.</p>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

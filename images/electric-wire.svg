@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset=".6" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b213f" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity=".35"/>
+  <circle cx="60" cy="270" r="70" fill="#ffffff" opacity=".28"/>
+  <ellipse cx="200" cy="278" rx="95" ry="12" fill="#0b213f" opacity=".08"/>
+  
+    <g filter="url(#shadow)">
+      <ellipse cx="200" cy="232" rx="92" ry="22" fill="#334155"/>
+      <rect x="112" y="108" width="176" height="124" rx="16" fill="url(#metal)"/>
+      <ellipse cx="200" cy="108" rx="88" ry="22" fill="#475569"/>
+      <ellipse cx="200" cy="108" rx="58" ry="13" fill="#fbbf24"/>
+      <ellipse cx="200" cy="108" rx="22" ry="6" fill="#1e293b"/>
+      <rect x="128" y="140" width="144" height="6" rx="3" fill="#f59e0b" opacity=".8"/>
+      <rect x="128" y="158" width="144" height="6" rx="3" fill="#ef4444" opacity=".8"/>
+      <rect x="128" y="176" width="144" height="6" rx="3" fill="#3b82f6" opacity=".8"/>
+      <rect x="128" y="194" width="144" height="6" rx="3" fill="#22c55e" opacity=".8"/>
+      <path d="M288 180 C320 180 330 220 300 245" fill="none" stroke="#f59e0b" stroke-width="9" stroke-linecap="round"/>
+    </g>
+</svg>

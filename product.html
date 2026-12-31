@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | Hridoy Electron &amp; Electronic</title>
+  <meta name="description" content="View specifications, price, availability and order details for electronics and electrical products at Hridoy Electron & Electronic.">
+  <link rel="icon" type="image/svg+xml" href="images/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="product">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb" id="product-breadcrumb"></nav>
+        <h1 id="page-product-title">Product Details</h1>
+        <p>Authentic stock · Warranty support · Cash on delivery</p>
+      </div>
+    </section>
+
+    <div class="container product-detail" id="product-detail" hidden>
+      <div class="detail-grid">
+        <div class="detail-gallery">
+          <div class="detail-badges" id="detail-badges"></div>
+          <img id="detail-image" src="" alt="" width="400" height="320">
+        </div>
+
+        <div class="detail-info">
+          <span class="detail-brand" id="detail-brand"></span>
+          <h2 class="detail-title" id="detail-title"></h2>
+          <div class="detail-meta" id="detail-meta"></div>
+
+          <div class="detail-price-box">
+            <span class="price-current" id="detail-price"></span>
+            <s class="price-old" id="detail-old-price"></s>
+            <span class="save-badge" id="detail-save" hidden></span>
+          </div>
+
+          <p class="detail-desc" id="detail-description"></p>
+          <p class="stock detail-stock-row" id="detail-stock"></p>
+
+          <div class="detail-actions">
+            <div class="qty-control" aria-label="Quantity">
+              <button type="button" id="qty-minus" aria-label="Decrease quantity">−</button>
+              <label class="sr-only" for="detail-qty">Quantity</label>
+              <input id="detail-qty" type="number" value="1" min="1" step="1" inputmode="numeric">
+              <button type="button" id="qty-plus" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="btn btn--primary btn--lg" type="button" id="detail-add-cart">Add to Cart</button>
+            <button class="btn btn--amber btn--lg" type="button" id="detail-buy-now">Buy Now</button>
+          </div>
+
+          <a class="btn btn--whatsapp btn--block" id="detail-whatsapp" href="#" target="_blank" rel="noopener noreferrer">Order / Ask on WhatsApp</a>
+          <p class="detail-note" style="margin-top:14px">
+            <span>🚚 Free delivery on orders over ৳5,000</span> ·
+            <span>💵 Cash on delivery available</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="specs-card">
+        <h2>Specifications</h2>
+        <table class="specs-table"><tbody id="detail-specs"></tbody></table>
+      </div>
+
+      <section class="section" style="padding-bottom:0" aria-labelledby="related-title">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">You May Also Like</span>
+            <h2 class="section-title" id="related-title">Related Products</h2>
+          </div>
+          <a class="section-link" href="products.html">View All →</a>
+        </div>
+        <div class="product-grid" id="related-products"></div>
+      </section>
+    </div>
+
+    <div class="container" id="product-not-found" hidden>
+      <div class="empty-state" style="margin:40px 0">
+        <div class="empty-icon" aria-hidden="true">📦</div>
+        <h3>Product not found</h3>
+        <p>The product you are looking for may have been moved or is unavailable.</p>
+        <a class="btn btn--primary" href="products.html">Browse All Products</a>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/product.js"></script>
+</body>
+</html>

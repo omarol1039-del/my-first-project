@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset=".6" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b213f" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity=".35"/>
+  <circle cx="60" cy="270" r="70" fill="#ffffff" opacity=".28"/>
+  <ellipse cx="200" cy="278" rx="95" ry="12" fill="#0b213f" opacity=".08"/>
+  
+    <g filter="url(#shadow)">
+      <rect x="136" y="152" width="128" height="104" rx="28" fill="url(#white)" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="136" y="152" width="128" height="40" rx="24" fill="#e2e8f0"/>
+      <circle cx="200" cy="216" r="6" fill="#38bdf8"/>
+      <path d="M150 120 C150 70 190 60 200 95 C210 60 250 70 250 120" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round"/>
+      <rect x="136" y="116" width="28" height="42" rx="14" fill="url(#metal)" transform="rotate(-12 150 137)"/>
+      <rect x="236" y="116" width="28" height="42" rx="14" fill="url(#metal)" transform="rotate(12 250 137)"/>
+      <circle cx="149" cy="136" r="9" fill="#60a5fa"/><circle cx="251" cy="136" r="9" fill="#60a5fa"/>
+    </g>
+</svg>

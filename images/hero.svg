@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 460" width="560" height="460" role="img" aria-label="Electronics and electrical products showcase">
+  <defs>
+    <linearGradient id="hphone" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="hglass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff" stop-opacity=".22"/><stop offset="1" stop-color="#ffffff" stop-opacity=".04"/></linearGradient>
+    <linearGradient id="hcard" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset="1" stop-color="#0f294d"/></linearGradient>
+    <filter id="hshadow" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020b1c" flood-opacity=".45"/></filter>
+  </defs>
+  <circle cx="280" cy="230" r="195" fill="#38bdf8" opacity=".09"/>
+  <circle cx="280" cy="230" r="145" fill="#3b82f6" opacity=".10"/>
+  <g filter="url(#hshadow)">
+    <!-- Back card: switches / breaker -->
+    <rect x="345" y="64" width="150" height="176" rx="20" fill="url(#hcard)" stroke="#60a5fa" stroke-opacity=".35"/>
+    <rect x="365" y="86" width="110" height="132" rx="12" fill="#ffffff" opacity=".08"/>
+    <rect x="385" y="106" width="70" height="22" rx="5" fill="#fbbf24"/>
+    <text x="420" y="122" font-family="sans-serif" font-size="11" font-weight="800" fill="#0b213f" text-anchor="middle">C32 MCB</text>
+    <rect x="392" y="142" width="56" height="46" rx="8" fill="#1e293b"/>
+    <rect x="410" y="150" width="20" height="30" rx="4" fill="#38bdf8"/>
+  </g>
+  <g filter="url(#hshadow)">
+    <!-- Headphone -->
+    <path d="M90 258 V214 A64 64 0 0 1 218 214 V258" fill="none" stroke="#0f172a" stroke-width="16" stroke-linecap="round"/>
+    <path d="M102 216 A52 52 0 0 1 206 216" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+    <rect x="74" y="236" width="38" height="68" rx="18" fill="#0f172a"/>
+    <rect x="84" y="246" width="24" height="48" rx="12" fill="#2563eb"/>
+    <rect x="196" y="236" width="38" height="68" rx="18" fill="#0f172a"/>
+    <rect x="200" y="246" width="24" height="48" rx="12" fill="#2563eb"/>
+  </g>
+  <g filter="url(#hshadow)">
+    <!-- Main smartphone -->
+    <rect x="192" y="94" width="168" height="318" rx="30" fill="#0f172a"/>
+    <rect x="200" y="102" width="152" height="302" rx="24" fill="url(#hphone)"/>
+    <path d="M200 300 Q276 250 352 318 V380 Q352 404 328 404 H224 Q200 404 200 380 Z" fill="#ffffff" opacity=".12"/>
+    <circle cx="276" cy="116" r="5" fill="#0f172a"/>
+    <rect x="212" y="148" width="86" height="14" rx="7" fill="#ffffff" opacity=".3"/>
+    <rect x="212" y="170" width="128" height="10" rx="5" fill="#ffffff" opacity=".18"/>
+    <rect x="212" y="188" width="104" height="10" rx="5" fill="#ffffff" opacity=".18"/>
+    <rect x="224" y="240" width="104" height="36" rx="18" fill="#ffffff"/>
+    <text x="276" y="263" font-family="sans-serif" font-size="14" font-weight="800" fill="#1e3a8a" text-anchor="middle">HRIDOY</text>
+    <rect x="212" y="298" width="128" height="64" rx="12" fill="url(#hglass)" stroke="#ffffff" stroke-opacity=".25"/>
+    <path d="M218 356 L268 298 H296 L232 362 Z" fill="#ffffff" opacity=".16"/>
+    <rect x="212" y="300" width="52" height="52" rx="12" fill="#0f172a" opacity=".55"/>
+    <circle cx="228" cy="316" r="8" fill="#94a3b8"/><circle cx="250" cy="316" r="8" fill="#94a3b8"/><circle cx="228" cy="338" r="8" fill="#94a3b8"/>
+  </g>
+  <g filter="url(#hshadow)">
+    <!-- LED bulb badge -->
+    <circle cx="120" cy="120" r="46" fill="#fbbf24" opacity=".2"/>
+    <circle cx="120" cy="114" r="30" fill="#fef9c3"/>
+    <rect x="106" y="140" width="28" height="16" rx="4" fill="#94a3b8"/>
+    <rect x="110" y="154" width="20" height="12" rx="4" fill="#64748b"/>
+  </g>
+  <circle cx="460" cy="330" r="8" fill="#fbbf24" opacity=".9"/>
+  <circle cx="70" cy="350" r="5" fill="#38bdf8" opacity=".8"/>
+</svg>

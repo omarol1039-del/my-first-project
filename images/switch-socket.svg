@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset=".6" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b213f" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity=".35"/>
+  <circle cx="60" cy="270" r="70" fill="#ffffff" opacity=".28"/>
+  <ellipse cx="200" cy="278" rx="95" ry="12" fill="#0b213f" opacity=".08"/>
+  
+    <g filter="url(#shadow)">
+      <rect x="96" y="66" width="208" height="188" rx="18" fill="url(#white)" stroke="#cbd5e1" stroke-width="2"/>
+      <rect x="110" y="80" width="180" height="160" rx="12" fill="#f8fafc" stroke="#e2e8f0"/>
+      <rect x="128" y="100" width="62" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="210" y="100" width="62" height="54" rx="8" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="136" y="108" width="46" height="38" rx="5" fill="#e2e8f0"/>
+      <rect x="218" y="108" width="46" height="38" rx="5" fill="#e2e8f0"/>
+      <circle cx="200" cy="190" r="40" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+      <circle cx="186" cy="178" r="5" fill="#334155"/><circle cx="214" cy="178" r="5" fill="#334155"/><circle cx="200" cy="204" r="5" fill="#334155"/>
+      <circle cx="150" cy="126" r="3" fill="#38bdf8"/><circle cx="232" cy="126" r="3" fill="#38bdf8"/>
+    </g>
+</svg>

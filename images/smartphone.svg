@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320" width="400" height="320" role="img">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563eb"/><stop offset=".55" stop-color="#3b82f6"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient>
+    <linearGradient id="screen2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1e3a8a"/><stop offset=".6" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#334155"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+    <linearGradient id="white" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffffff"/><stop offset="1" stop-color="#e2e8f0"/></linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbbf24"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#0b213f" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="400" height="320" rx="20" fill="url(#bg)"/>
+  <circle cx="330" cy="60" r="90" fill="#ffffff" opacity=".35"/>
+  <circle cx="60" cy="270" r="70" fill="#ffffff" opacity=".28"/>
+  <ellipse cx="200" cy="278" rx="95" ry="12" fill="#0b213f" opacity=".08"/>
+  
+  <g filter="url(#shadow)">
+    <rect x="141" y="42" width="118" height="226" rx="22" fill="url(#metal)"/>
+    <rect x="147" y="48" width="106" height="214" rx="17" fill="url(#screen)"/>
+    <path d="M147 190 Q200 150 253 205 V245 Q253 262 236 262 H164 Q147 262 147 245 Z" fill="#ffffff" opacity=".12"/>
+    <circle cx="200" cy="62" r="4" fill="#0f172a"/>
+    <rect x="151" y="82" width="60" height="12" rx="6" fill="#ffffff" opacity=".25"/>
+    <rect x="151" y="102" width="98" height="8" rx="4" fill="#ffffff" opacity=".16"/>
+    <rect x="151" y="116" width="80" height="8" rx="4" fill="#ffffff" opacity=".16"/>
+    <rect x="163" y="150" width="74" height="26" rx="13" fill="#ffffff" opacity=".9"/>
+    <text x="200" y="167" font-family="sans-serif" font-size="11" font-weight="700" fill="#1e3a8a" text-anchor="middle">HRIDOY</text>
+    
+    <rect x="154" y="55" width="38" height="38" rx="11" fill="#0f172a" opacity=".65"/>
+    <circle cx="165" cy="66" r="6" fill="#94a3b8"/><circle cx="181" cy="66" r="6" fill="#94a3b8"/>
+  </g>
+  <rect x="259" y="92" width="3" height="28" rx="1.5" fill="#475569"/>
+  <rect x="138" y="92" width="3" height="20" rx="1.5" fill="#475569"/>
+</svg>

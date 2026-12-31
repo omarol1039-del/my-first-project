@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Products | Hridoy Electron &amp; Electronic</title>
+  <meta name="description" content="Browse and filter mobile phones, chargers, earphones, power banks, electric wires, switches, LED lights, circuit breakers and more at Hridoy Electron & Electronic.">
+  <meta name="robots" content="index, follow">
+  <link rel="icon" type="image/svg+xml" href="images/hero.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="products">
+  <div id="site-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a> › <span aria-current="page" id="page-crumb">All Products</span>
+        </nav>
+        <h1 id="catalog-title">All Products</h1>
+        <p id="catalog-subtitle">Browse our full range of genuine electronics and electrical supplies.</p>
+      </div>
+    </section>
+
+    <div class="container catalog-layout">
+      <!-- Filter Sidebar -->
+      <aside class="filters-panel" id="filters-panel" aria-label="Product filters">
+        <div class="filters-head">
+          <h2>Filters</h2>
+          <button class="filter-clear" type="button" id="clear-filters">Clear all</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>Category</h3>
+          <div id="category-filters"></div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Subcategory</h3>
+          <div id="subcategory-filters"></div>
+        </div>
+
+        <div class="filter-group">
+          <h3>Price Range (৳)</h3>
+          <div class="price-inputs">
+            <label class="sr-only" for="min-price">Minimum price</label>
+            <input id="min-price" type="number" min="0" inputmode="numeric" placeholder="Min">
+            <span aria-hidden="true">–</span>
+            <label class="sr-only" for="max-price">Maximum price</label>
+            <input id="max-price" type="number" min="0" inputmode="numeric" placeholder="Max">
+          </div>
+          <button class="btn btn--soft btn--sm btn--block" type="button" id="apply-price" style="margin-top:10px">Apply Price</button>
+        </div>
+
+        <div class="filter-group">
+          <h3>Availability</h3>
+          <label class="filter-option"><input type="checkbox" id="in-stock-only"> In stock only</label>
+        </div>
+
+        <div class="filter-group">
+          <h3>Collection</h3>
+          <div id="badge-filters"></div>
+        </div>
+      </aside>
+
+      <!-- Catalog Main -->
+      <section class="catalog-grid" aria-label="Product listing">
+        <div class="catalog-toolbar">
+          <div class="catalog-search">
+            <label class="sr-only" for="catalog-search-input">Search products</label>
+            <input id="catalog-search-input" type="search" placeholder="Search by name, brand or keyword...">
+            <button type="button" id="catalog-search-btn" aria-label="Search products">Search</button>
+          </div>
+          <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button class="btn btn--outline btn--sm mobile-filter-toggle" type="button" id="mobile-filter-toggle">⚙ Filters</button>
+            <div class="sort-wrap">
+              <label for="sort-select">Sort by:</label>
+              <select id="sort-select">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="newest">Newest First</option>
+                <option value="rating">Top Rated</option>
+                <option value="name">Name: A – Z</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <p class="result-count" id="result-count" aria-live="polite"></p>
+        <div class="active-chips" id="active-chips"></div>
+        <div class="product-grid" id="catalog-products"></div>
+        <div class="empty-state" id="catalog-empty" hidden>
+          <div class="empty-icon" aria-hidden="true">🔍</div>
+          <h3>No products found</h3>
+          <p>Try a different search term or clear some filters to see more products.</p>
+          <button class="btn btn--primary" type="button" id="empty-clear">Clear All Filters</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/catalog.js"></script>
+</body>
+</html>
